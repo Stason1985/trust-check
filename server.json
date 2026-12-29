@@ -1,0 +1,31 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.Stason1985/trust-check",
+  "description": "Сверка фактов текста с источником и чек-лист готовности объявления к отправке.",
+  "version": "0.1.1",
+  "websiteUrl": "https://spru-skills-mcp.spru.run/mcp/trust-check/mcp",
+  "title": "Trust Check — проверка перед отправкой",
+  "repository": {
+    "url": "https://github.com/Stason1985/trust-check",
+    "source": "github"
+  },
+  "packages": [
+    {
+      "registryType": "npm",
+      "registryBaseUrl": "https://registry.npmjs.org",
+      "identifier": "@szhmi/trust-check-spru",
+      "version": "0.1.0",
+      "transport": {
+        "type": "stdio"
+      },
+      "runtimeHint": "npx",
+      "environmentVariables": []
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://spru-skills-mcp.spru.run/mcp/trust-check/mcp"
+    }
+  ]
+}

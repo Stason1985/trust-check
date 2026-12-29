@@ -1,0 +1,9 @@
+{
+  "$schema": "https://glama.ai/mcp/schemas/server.json",
+  "maintainers": [
+    {
+      "name": "Stas Shakun",
+      "email": "szhmi@pm.me"
+    }
+  ]
+}

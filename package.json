@@ -1,0 +1,40 @@
+{
+  "name": "@szhmi/trust-check-spru",
+  "version": "0.1.1",
+  "description": "Сверяет цены, площади, даты, телефоны и ссылки в готовом тексте с источником и проверяет объявление по чек-листу перед отправкой.",
+  "license": "MIT",
+  "type": "module",
+  "keywords": [
+    "trust-check",
+    "fact-check",
+    "verify",
+    "facts",
+    "сверка",
+    "факты",
+    "проверка",
+    "чек-лист"
+  ],
+  "author": "Spru <szhmi@pm.me>",
+  "homepage": "https://spru-skills-mcp.spru.run/mcp/trust-check/mcp",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Stason1985/trust-check.git"
+  },
+  "files": [
+    "skills/",
+    "README.md",
+    "README.en.md",
+    "LICENSE",
+    "INSTALL.md",
+    "server.json",
+    "examples/"
+  ],
+  "bin": {
+    "trust-check-spru": "skills/trust-check/scripts/trust_check.py"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {},
+  "mcpName": "io.github.Stason1985/trust-check"
+}
